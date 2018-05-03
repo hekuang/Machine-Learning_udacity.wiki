@@ -1,13 +1,11 @@
- computer program is said to
+### Supervised Learning :　"right answers" given
+* Regression: Predict continuous valued output(price)
+* Classification : Discrete valued output(0 or 1)
+### Unsupervised Learning: 
 
- learn from experience E with respect to some task T 
+## Model and Cost Function
+###  Model Representation
 
-and some performance measure P  
+linear regression (线性回归）  
 
-if its  performance on T, as measured by P, improves with experience E.
-
-Suppose we feed a learning algorithm a lot of historical weather
-
-data, and have it learn to predict weather. What would be a
-
-reasonable choice for P?
+ ![hypothesis.](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/H6qTdZmYEeaagxL7xdFKxA_2f0f671110e8f7446bb2b5b2f75a8874_Screenshot-2016-10-23-20.14.58.png?expiry=1525478400000&hmac=hvnzVjHQuY1cWSt7rDGLGvntA9eITX_1kL3o9zXnLXQ)
